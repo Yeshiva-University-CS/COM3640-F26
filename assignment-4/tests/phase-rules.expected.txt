@@ -1,0 +1,35 @@
+line 2: REJECTED no trial has been created
+line 3: REJECTED no trial has been created
+line 4: OK trial T7 created: Calmex for Insomnia, ages 30-60
+line 5: REJECTED trial T7 already exists
+line 6: REJECTED target enrollment has not been set
+line 7: REJECTED SCREEN is not allowed in the Planning phase
+line 8: REJECTED Baseline visit is not allowed in the Planning phase
+line 9: REJECTED ACTIVATE is not allowed in the Planning phase
+line 10: OK target enrollment set to 3
+line 11: OK target enrollment set to 2
+line 12: OK recruiting started (target 2)
+line 13: REJECTED TARGET is not allowed in the Recruiting phase
+line 14: REJECTED RANDOMIZE is not allowed in the Recruiting phase
+line 15: REJECTED Week4 visit is not allowed in the Recruiting phase
+line 16: REJECTED COMPLETE is not allowed in the Recruiting phase
+line 17: REJECTED ANALYZE is not allowed in the Recruiting phase
+line 18: OK P001 accepted (age 46), enrolled 2026-02-01
+line 19: REJECTED only 1 of 2 participants accepted
+line 20: REJECTED P001 was already screened
+line 21: OK P002 rejected (age 26, outside 30-60)
+line 22: OK P003 accepted (age 59), enrolled 2026-02-01; target reached (2 of 2)
+line 23: REJECTED enrollment is full (target 2 reached)
+line 24: OK trial is active (2 participants)
+line 25: REJECTED SCREEN is not allowed in the Active phase
+line 26: REJECTED RECRUIT is not allowed in the Active phase
+line 27: REJECTED ANALYZE is not allowed in the Active phase
+line 28: REJECTED P001 has no Final visit
+
+TRIAL T7: Calmex for Insomnia, ages 30-60
+state: Active
+target: 2; screened: 3; accepted: 2; rejected: 1
+P001 accepted 2026-02-01, not randomized, visits: none
+P002 rejected, age 26
+P003 accepted 2026-02-01, not randomized, visits: none
+commands: 27; ok: 8; rejected: 19; invalid: 0

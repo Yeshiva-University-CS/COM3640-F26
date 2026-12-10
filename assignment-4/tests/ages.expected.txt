@@ -1,0 +1,16 @@
+line 2: OK trial T5 created: Dermax for Eczema, ages 22-22
+line 3: OK target enrollment set to 3
+line 4: OK recruiting started (target 3)
+line 5: OK P020 rejected (age 21, outside 22-22)
+line 6: OK P021 accepted (age 22), enrolled 2026-03-01
+line 7: OK P022 accepted (age 22), enrolled 2026-03-01
+line 8: OK P023 accepted (age 22), enrolled 2026-02-28; target reached (3 of 3)
+
+TRIAL T5: Dermax for Eczema, ages 22-22
+state: Recruiting
+target: 3; screened: 4; accepted: 3; rejected: 1
+P020 rejected, age 21
+P021 accepted 2026-03-01, not randomized, visits: none
+P022 accepted 2026-03-01, not randomized, visits: none
+P023 accepted 2026-02-28, not randomized, visits: none
+commands: 7; ok: 7; rejected: 0; invalid: 0

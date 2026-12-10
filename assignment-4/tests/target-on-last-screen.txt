@@ -1,0 +1,9 @@
+# the screening that reaches the target is also the 2 x target-th: no termination
+TRIAL T11 Ostevo Osteoporosis 50 75
+TARGET 2
+RECRUIT
+SCREEN P001 1990-01-01 2026-04-01
+SCREEN P002 1945-01-01 2026-04-01
+SCREEN P003 1960-01-01 2026-04-01
+SCREEN P004 1970-01-01 2026-04-02
+ACTIVATE

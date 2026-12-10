@@ -1,0 +1,47 @@
+line 2: OK trial T42 created: Vasoril for Hypertension, ages 35-70
+line 3: OK target enrollment set to 4
+line 4: OK recruiting started (target 4)
+line 5: OK P101 accepted (age 55), enrolled 2026-02-02
+line 6: OK P102 accepted (age 60), enrolled 2026-02-02
+line 7: OK P103 accepted (age 45), enrolled 2026-02-03
+line 8: OK P104 accepted (age 50), enrolled 2026-02-03; target reached (4 of 4)
+line 9: OK P101 Baseline visit recorded on 2026-02-09
+line 10: OK P102 Baseline visit recorded on 2026-02-09
+line 11: OK P103 Baseline visit recorded on 2026-02-10
+line 12: OK P104 Baseline visit recorded on 2026-02-10
+line 13: OK trial is active (4 participants)
+line 14: OK P101 assigned to Treatment
+line 15: OK P102 assigned to Control
+line 16: OK P103 assigned to Treatment
+line 17: OK P104 assigned to Control
+line 18: OK P101 Week4 visit recorded on 2026-03-09
+line 19: OK P102 Week4 visit recorded on 2026-03-09
+line 20: OK P103 Week4 visit recorded on 2026-03-10
+line 21: OK P104 Week4 visit recorded on 2026-03-10
+line 22: OK P101 Week8 visit recorded on 2026-04-06
+line 23: OK P102 Week8 visit recorded on 2026-04-06
+line 24: OK P103 Week8 visit recorded on 2026-04-07
+line 25: OK P104 Week8 visit recorded on 2026-04-07
+line 26: OK P101 Week12 visit recorded on 2026-05-04
+line 27: OK P102 Week12 visit recorded on 2026-05-04
+line 28: OK P103 Week12 visit recorded on 2026-05-05
+line 29: OK P104 Week12 visit recorded on 2026-05-05
+line 30: OK P101 Final visit recorded on 2026-06-01
+line 31: OK P102 Final visit recorded on 2026-06-01
+line 32: OK P103 Final visit recorded on 2026-06-02
+line 33: OK P104 Final visit recorded on 2026-06-02
+line 34: OK trial completed (4 participants)
+line 35: OK relief at Final visit: Treatment 50.0% (1 of 2), Control 50.0% (1 of 2)
+line 36: OK mean change in severity, baseline minus final: Treatment 5.00, Control 2.00
+line 37: OK mean change in systolic, baseline minus final: Treatment 35.50, Control 9.50
+line 38: OK mean change in weight, baseline minus final: Treatment 3.65, Control 1.05
+line 39: OK median days to relief: Treatment 49.0 days (2 of 2), Control 91.0 days (1 of 2)
+
+TRIAL T42: Vasoril for Hypertension, ages 35-70
+state: Completed
+target: 4; screened: 4; accepted: 4; rejected: 0
+P101 accepted 2026-02-02, Treatment, visits: Baseline Week4 Week8 Week12 Final
+P102 accepted 2026-02-02, Control, visits: Baseline Week4 Week8 Week12 Final
+P103 accepted 2026-02-03, Treatment, visits: Baseline Week4 Week8 Week12 Final
+P104 accepted 2026-02-03, Control, visits: Baseline Week4 Week8 Week12 Final
+commands: 38; ok: 38; rejected: 0; invalid: 0

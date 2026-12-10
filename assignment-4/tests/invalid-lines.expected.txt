@@ -1,0 +1,38 @@
+line 2: INVALID unknown command "HELLO"
+line 3: INVALID usage: TRIAL <trial-id> <drug> <indication> <min-age> <max-age>
+line 4: INVALID invalid age "abc"
+line 5: INVALID invalid age "121"
+line 6: INVALID invalid age range 65-18
+line 7: OK trial T1 created: Zentrol for Migraine, ages 18-65
+line 8: INVALID invalid target "1"
+line 9: INVALID invalid target "+3"
+line 10: OK target enrollment set to 3
+line 11: INVALID usage: RECRUIT
+line 12: OK recruiting started (target 3)
+line 13: INVALID invalid participant id "P1"
+line 14: INVALID invalid date "1990-13-01"
+line 15: INVALID invalid date "2026-02-30"
+line 16: INVALID date of birth 2027-01-01 is after screening date 2026-01-05
+line 17: OK P001 accepted (age 36), enrolled 2026-01-05
+line 18: INVALID usage: VISIT <participant> <visit-type> <date> <severity> <systolic> <weight> <symptom-free>
+line 19: INVALID invalid visit type "Week6"
+line 20: INVALID invalid date "2026-1-6"
+line 21: INVALID invalid severity "11"
+line 22: INVALID invalid systolic "300"
+line 23: INVALID invalid weight "-81.5"
+line 24: INVALID invalid weight "81."
+line 25: INVALID invalid weight "0"
+line 26: INVALID invalid symptom-free "maybe"
+line 27: OK P001 Baseline visit recorded on 2026-01-06
+line 28: INVALID unknown command "screen"
+line 29: INVALID usage: RANDOMIZE <participant>
+line 30: INVALID usage: ANALYZE relief | ANALYZE change <severity|systolic|weight> | ANALYZE time-to-relief
+line 31: INVALID usage: ANALYZE relief | ANALYZE change <severity|systolic|weight> | ANALYZE time-to-relief
+line 32: INVALID usage: ACTIVATE
+line 33: INVALID usage: COMPLETE
+
+TRIAL T1: Zentrol for Migraine, ages 18-65
+state: Recruiting
+target: 3; screened: 1; accepted: 1; rejected: 0
+P001 accepted 2026-01-05, not randomized, visits: Baseline
+commands: 32; ok: 5; rejected: 0; invalid: 27

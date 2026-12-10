@@ -1,0 +1,20 @@
+line 2: OK trial T9 created: Respira for Asthma, ages 40-50
+line 3: OK target enrollment set to 2
+line 4: OK recruiting started (target 2)
+line 5: OK P010 accepted (age 46), enrolled 2026-03-10
+line 6: OK P011 rejected (age 36, outside 40-50)
+line 7: OK P012 rejected (age 51, outside 40-50)
+line 8: OK P013 rejected (age 39, outside 40-50); trial terminated (4 screened, 1 accepted, target 2)
+line 9: REJECTED SCREEN is not allowed in the Terminated phase
+line 10: REJECTED Baseline visit is not allowed in the Terminated phase
+line 11: REJECTED ACTIVATE is not allowed in the Terminated phase
+line 12: REJECTED TARGET is not allowed in the Terminated phase
+
+TRIAL T9: Respira for Asthma, ages 40-50
+state: Terminated
+target: 2; screened: 4; accepted: 1; rejected: 3
+P010 accepted 2026-03-10, not randomized, visits: none
+P011 rejected, age 36
+P012 rejected, age 51
+P013 rejected, age 39
+commands: 11; ok: 7; rejected: 4; invalid: 0

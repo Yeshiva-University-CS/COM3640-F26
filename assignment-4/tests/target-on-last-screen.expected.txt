@@ -1,0 +1,17 @@
+line 2: OK trial T11 created: Ostevo for Osteoporosis, ages 50-75
+line 3: OK target enrollment set to 2
+line 4: OK recruiting started (target 2)
+line 5: OK P001 rejected (age 36, outside 50-75)
+line 6: OK P002 rejected (age 81, outside 50-75)
+line 7: OK P003 accepted (age 66), enrolled 2026-04-01
+line 8: OK P004 accepted (age 56), enrolled 2026-04-02; target reached (2 of 2)
+line 9: OK trial is active (2 participants)
+
+TRIAL T11: Ostevo for Osteoporosis, ages 50-75
+state: Active
+target: 2; screened: 4; accepted: 2; rejected: 2
+P001 rejected, age 36
+P002 rejected, age 81
+P003 accepted 2026-04-01, not randomized, visits: none
+P004 accepted 2026-04-02, not randomized, visits: none
+commands: 8; ok: 8; rejected: 0; invalid: 0

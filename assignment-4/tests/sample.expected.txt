@@ -1,0 +1,34 @@
+line 2: OK trial T100 created: Zentrol for Migraine, ages 18-65
+line 3: OK target enrollment set to 2
+line 4: OK recruiting started (target 2)
+line 6: OK P001 accepted (age 35), enrolled 2026-01-05
+line 7: OK P002 rejected (age 75, outside 18-65)
+line 8: OK P003 accepted (age 24), enrolled 2026-01-06; target reached (2 of 2)
+line 9: OK P001 Baseline visit recorded on 2026-01-08
+line 10: REJECTED RANDOMIZE is not allowed in the Recruiting phase
+line 11: OK trial is active (2 participants)
+line 12: OK P003 Baseline visit recorded on 2026-01-09
+line 13: OK P001 assigned to Treatment
+line 14: OK P003 assigned to Control
+line 16: OK P001 Week4 visit recorded on 2026-02-05
+line 17: OK P003 Week4 visit recorded on 2026-02-06
+line 18: OK P001 Week8 visit recorded on 2026-03-05
+line 19: REJECTED P003's next visit is Week8, not Week12
+line 20: OK P003 Week8 visit recorded on 2026-03-06
+line 21: OK P001 Week12 visit recorded on 2026-04-02
+line 22: OK P003 Week12 visit recorded on 2026-04-03
+line 23: OK P001 Final visit recorded on 2026-04-30
+line 24: OK P003 Final visit recorded on 2026-05-01
+line 25: OK trial completed (2 participants)
+line 27: OK relief at Final visit: Treatment 100.0% (1 of 1), Control 0.0% (0 of 1)
+line 28: OK mean change in severity, baseline minus final: Treatment 6.00, Control 2.00
+line 29: OK median days to relief: Treatment 59.0 days (1 of 1), Control no relief (0 of 1)
+line 30: INVALID usage: ANALYZE relief | ANALYZE change <severity|systolic|weight> | ANALYZE time-to-relief
+
+TRIAL T100: Zentrol for Migraine, ages 18-65
+state: Completed
+target: 2; screened: 3; accepted: 2; rejected: 1
+P001 accepted 2026-01-05, Treatment, visits: Baseline Week4 Week8 Week12 Final
+P002 rejected, age 75
+P003 accepted 2026-01-06, Control, visits: Baseline Week4 Week8 Week12 Final
+commands: 26; ok: 23; rejected: 2; invalid: 1
